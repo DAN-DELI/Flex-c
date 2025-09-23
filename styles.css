@@ -1,0 +1,76 @@
+
+
+body {
+  margin: 0px;
+}
+.nav__barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0,5rem;
+  background-color: rgb(120, 120, 136);
+  justify-content: center;
+}
+
+.ul__list {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  background-color: transparent;
+  gap:50px;
+}
+
+.ul__list li a{
+  background-color: rgb(255, 255, 255);
+  text-decoration: none;
+  color: inherit;
+  font-weight: bold;
+  padding: 5px 10px;
+  border: 1px solid black;
+  border-radius: 12px;
+}
+
+li a:hover {
+  background-color: rgba(0, 0, 0, 0.486);
+  color: #fff;
+}
+
+/* Card de producto */
+div.product-card{
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(0, 0, 255, 0.11);
+  margin: 10px auto;
+  padding: 20px;
+  width: 180px;
+  border-radius:10px;
+  font-weight: bold;
+  text-align: center;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  
+}
+
+h2.product-card__tittle {
+  color: rgb(58, 58, 141);
+  margin-top: 0px;
+}
+
+.product-card__imagen {
+  width: 180px;
+  height: 200px;
+  border-radius: 5px;
+}
+
+/*Button*/
+button {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+button:hover {
+  background: rgba(0, 0, 0, 0.486);
+  color: #fff;
+}
+
+
