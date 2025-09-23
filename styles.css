@@ -7,7 +7,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0,5rem;
+  padding: 0.5rem;
   background-color: rgb(120, 120, 136);
   justify-content: center;
 }
@@ -50,7 +50,7 @@ div.product-card{
   
 }
 
-h2.product-card__tittle {
+h2.product-card__title {
   color: rgb(58, 58, 141);
   margin-top: 0px;
 }
@@ -74,16 +74,296 @@ button:hover {
 }
 
 /*Galeria*/
-div.galeria {
+div.galeria__todo {
   display: flex;
-  background-color: aqua;
+  background-color: rgb(97, 117, 117);
   margin: 20px;
   padding: 20px;
   flex-wrap: wrap;
+  gap: 10px;
+  text-align: center;
+  padding: 20px;
+  border-radius: 5px;
 }
 
-div.galeria__card {
-  width: 130px;
-  flex-wrap: wrap;
+div.galeria h2 {
+  width: 100%;
+  text-align: center;
+  font-size: 35px;
+}
+
+.galeria__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: rgb(155, 155, 155);
+  width: 24%;
+  border-radius: 10px;
+  padding: 10px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.galeria .galeria__imagen {
+  width: 200px;
+  padding: 10px;
+}
+
+.galeria__card h1 {
+  font-size: 18px;
+  margin: 10px 0 0 0;
+  text-align: center;
+  color: #333;
+}
+
+/* Formulario de contacto */
+.contact-form__row {
+  display: flex;
+  gap: 1rem;
+}
+.contact-form__input {
+  flex: 1;
+}
+
+/* Formulario de contacto */
+.contact-form {
+  max-width: 600px;
+  margin: 20px auto;
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form__row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contact-form__label {
+  font-weight: bold;
+  color: #333;
+}
+
+.contact-form__input,
+.contact-form__textarea {
+  padding: 10px;
+  border: 1px solid #615c5c;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.contact-form__textarea {
+  min-height: 120px;
+}
+
+/* Encabezado de sección */
+.section-header {
+  display: flex;
+  justify-content: center;
+  margin: 20px 20px;
+}
+
+.section-header__title {
+  font-size: 24px;
+  color: #222;
+  margin: 0;
+}
+
+.section-header__title::before {
+  content: "📩";
+  margin-right: 10px;
+  font-size: 28px;
+}
+
+/* Lista de tareas */
+.task-list {
+  margin: 30px auto;
+  max-width: 600px;
+  text-align: center;
+  background-color: #22222244;
+}
+
+.task-list__title {
+  font-size: 22px;
+  margin: 15px;
+  color: #222;
+  padding-top: 20px;
+  color:rgb(49, 49, 124);
+  font-size: 30px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.task-list__items {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  gap:10px;
+  padding: 15px;
+  margin: 0;
+}
+
+.task-list__item {
+  background: #f4f4f4;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Testimonio */
+.testimonio {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 600px;
+  margin: 30px auto;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.testimonio__avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%; 
+  border: 2px solid #555;
+}
+
+.testimonio__contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.testimonio__nombre {
+  font-weight: bold;
+  font-size: 18px;
+  margin: 0;
+  color: #222;
+}
+
+.testimonio__texto {
+  font-style: italic;
+  color: #555;
+  margin: 0;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  background: #222;
+  color: #fff;
+  padding: 30px 50px;
+}
+
+.footer__columna {
+  flex: 1; 
+}
+
+.footer__titulo {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #f0db4f;
+}
+
+.footer__texto {
+  font-size: 14px;
+  margin: 5px 0;
+  color: #ccc;
+}
+
+.footer__lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer__link {
+  text-decoration: none;
+  color: #ccc;
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* Sección de precios */
+.precios {
+  text-align: center;
+  padding: 50px 20px;
+  background: #f5f5f5;
+}
+
+.precios__titulo {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.precios__contenedor {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+
+.precios__card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  flex: 1;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.precios__card--destacado {
+  border: 2px solid #007bff;
+}
+
+.precios__plan {
+  font-size: 20px;
+  font-weight: bold;
+  color: #222;
+}
+
+.precios__precio {
+  font-size: 22px;
+  color: #007bff;
+  margin: 10px 0;
+}
+
+.precios__lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.precios__item {
+  margin: 5px 0;
+  color: #555;
+}
+
+.precios__button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.precios__button:hover {
+  background: #0056b3;
 }
 

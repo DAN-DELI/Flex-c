@@ -13,7 +13,7 @@
       <li><a href="#">Inicio</a></li>
       <li><a href="#">Servicio</a></li>
       <li><a href="#">Contacto</a></li>
-      <li><a href="#">Atencion al cliente</a></l>
+      <li><a href="#">Atencion al cliente</a></lis>
       <li><a href="prueba.html">prueba aqui</a></li>
     </ul>
   </nav>
@@ -21,8 +21,8 @@
 
 <main>
   <div class="product-card">
-    <h2 class="product-card__tittle">ALBUM</h2>
-    <img src="imagendisco.jpg"  alt:"Disco de musica" class="product-card__imagen">
+    <h2 class="product-card__title">ALBUM</h2>
+    <img src="imagendisco.jpg"  alt="Disco de musica" class="product-card__imagen">
     <p>Disco parte del album publicado en 1970</p>
     <button type="button">Comprar</button>
   </div>
@@ -30,15 +30,146 @@
 <!-- Galeria de imagenes-->
 <div class="galeria">
   <h2 class="galeria__tittle">Galeria de imagenes</h2>
+  <div class="galeria__todo">
     <div class="galeria__card"><img src="galeria/14Dokkan.webp" alt="14Dokkan" class="galeria__imagen"><h1>14Dokkan</h1></div>
     <div class="galeria__card"><img src="galeria/15Dokkan.webp" alt="15Dokkan" class="galeria__imagen"><h1>15Dokkan</h1></div>
     <div class="galeria__card"><img src="galeria/17_Artwork.webp" alt="17_Artwork" class="galeria__imagen"><h1>17_Artwork</h1></div>
     <div class="galeria__card"><img src="galeria/Android19.webp" alt="Android19" class="galeria__imagen"><h1>Android19</h1></div>
     <div class="galeria__card"><img src="galeria/Androide13normal.webp" alt="Androide13normal" class="galeria__imagen"><h1> Androide13normal</h1></div>
     <div class="galeria__card"><img src="galeria/Androide_16.webp" alt="Androide_16" class="galeria__imagen"><h1>Androide 16</h1></div>
-    <div class="galeria__card"><img src="galeria/Androide_18_Artwork.webp" alt="Androide_18_Artwork" class="galeria__imagen""><h1>Androide 18 Artwork</h1></div>
+    <div class="galeria__card"><img src="galeria/Androide_18_Artwork.webp" alt="Androide_18_Artwork" class="galeria__imagen"><h1>Androide 18 Artwork</h1></div>
     <div class="galeria__card"><img src="galeria/Babidi_Artwork.webp" alt="Babidi_Artwork" class="galeria__imagen"><h1>Babidi Artwork</h1></div>
+  </div>  
 </div>
+
+<!-- Formulario de contacto-->
+<!-- Formulario de contacto -->
+<div class="contact">
+  <form class="contact-form">
+    
+    <div class="contact-form__row">
+      <label for="nombre" class="contact-form__label">Nombre</label>
+      <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" class="contact-form__input" required>
+    </div>
+
+    <div class="contact-form__row">
+      <label for="apellidos" class="contact-form__label">Apellidos</label>
+      <input type="text" id="apellidos" name="apellidos" placeholder="Tus apellidos" class="contact-form__input" required>
+    </div>
+
+    <div class="contact-form__row">
+      <label for="edad" class="contact-form__label">Edad</label>
+      <input type="number" id="edad" name="edad" placeholder="Tu edad" class="contact-form__input" min="1" max="120" required>
+    </div>
+
+    <div class="contact-form__row">
+      <label for="gmail" class="contact-form__label">Correo Gmail</label>
+      <input type="email" id="gmail" name="gmail" placeholder="ejemplo@gmail.com" class="contact-form__input" required>
+    </div>
+
+    <div class="contact-form__row">
+      <label for="numero" class="contact-form__label">Número</label>
+      <input type="tel" id="numero" name="numero" placeholder="Tu número de contacto" class="contact-form__input" pattern="[0-9]{10}" required>
+    </div>
+
+    <div class="contact-form__row">
+      <label for="mensaje" class="contact-form__label">Mensaje</label>
+      <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje aquí" class="contact-form__textarea" required></textarea>
+    </div>
+
+    <button type="submit" class="contact-form__button--basic">Enviar</button>
+  </form>
+</div>
+
+<!-- Encabezado de sección -->
+<header class="section-header">
+  <h2 class="section-header__title">Encabezado de seccion</h2>
+</header>
+
+<!-- Lista de tareas -->
+<section class="task-list">
+  <h2 class="task-list__title">Lista de Tareas</h2>
+  <ul class="task-list__items">
+    <li class="task-list__item">✅ Terminar el HTML</li>
+    <li class="task-list__item">✏️ Mejorar el CSS</li>
+    <li class="task-list__item">📤 Entregar el proyecto</li>
+  </ul>
+</section>
+
+<!-- Testimonio -->
+<section class="testimonio">
+  <img src="galeria/tavella.jpg" alt="Foto de usuario" class="testimonio__avatar">
+  <div class="testimonio__content">
+    <h3 class="testimonio__name">Juan Pérez</h3>
+    <p class="testimonio__text">“El servicio fue excelente, superó mis expectativas. Recomiendo este producto al 100%.”</p>
+  </div>
+</section>
+
+<!-- Sección de precios -->
+<section class="precios">
+  <h2 class="precios__titulo">Nuestros Planes</h2>
+  <div class="precios__contenedor">
+    
+    <div class="precios__card">
+      <h3 class="precios__plan">Básico</h3>
+      <p class="precios__precio">$9.000 / mes</p>
+      <ul class="precios__lista">
+        <li class="precios__item">1 usuario</li>
+        <li class="precios__item">Soporte limitado</li>
+        <li class="precios__item">Acceso básico</li>
+      </ul>
+      <button class="precios__button">Comprar</button>
+    </div>
+
+    <div class="precios__card precios__card--destacado">
+      <h3 class="precios__plan">Pro</h3>
+      <p class="precios__precio">$19.000 / mes</p>
+      <ul class="precios__lista">
+        <li class="precios__item">5 usuarios</li>
+        <li class="precios__item">Soporte 24/7</li>
+        <li class="precios__item">Acceso completo</li>
+      </ul>
+      <button class="precios__button">Comprar</button>
+    </div>
+
+    <div class="precios__card">
+      <h3 class="precios__plan">Premium</h3>
+      <p class="precios__precio">$29.000 / mes</p>
+      <ul class="precios__lista">
+        <li class="precios__item">Usuarios ilimitados</li>
+        <li class="precios__item">Soporte dedicado</li>
+        <li class="precios__item">Extras exclusivos</li>
+      </ul>
+      <button class="precios__button">Comprar</button>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer__columna">
+    <h4 class="footer__titulo">Sobre nosotros</h4>
+    <p class="footer__texto">Somos una empresa dedicada a ofrecer los mejores productos y servicios.</p>
+  </div>
+  <div class="footer__columna">
+    <h4 class="footer__titulo">Enlaces</h4>
+    <ul class="footer__lista">
+      <li><a href="#" class="footer__link">Inicio</a></li>
+      <li><a href="#" class="footer__link">Servicios</a></li>
+      <li><a href="#" class="footer__link">Contacto</a></li>
+    </ul>
+  </div>
+  <div class="footer__columna">
+    <h4 class="footer__titulo">Contacto</h4>
+    <p class="footer__texto">Tel: +57 300 123 4567</p>
+    <p class="footer__texto">Email: info@empresa.com</p>
+  </div>
+</footer>
+
+
+
 
 </main>
 
