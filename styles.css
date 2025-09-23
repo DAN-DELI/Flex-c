@@ -73,4 +73,17 @@ button:hover {
   color: #fff;
 }
 
+/*Galeria*/
+div.galeria {
+  display: flex;
+  background-color: aqua;
+  margin: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+div.galeria__card {
+  width: 130px;
+  flex-wrap: wrap;
+}
 
